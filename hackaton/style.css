@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(40, 40, 57);
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    color: white;
+    margin-top: 35px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.class2{
+width: 400px;
+color: white;
+margin-left: 200px;
+margin-top: 100px;
+}
+
+.class2 p{
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+.class2 h1{
+    font-size: 60px;
+    color: palevioletred;
+}
+
+
+main{
+    display: flex;
+    justify-content: space-between;
+}
+ main img{
+    margin-right: 80px;
+    margin-top: 100px;
+ }
+
+ button{
+  width: 150px;
+  height: 40px;
+    background-color: palevioletred;
+    margin-top: 50px;
+    font-size: 15px;
+    color: white;
+ }
+
+ button:hover{
+    background-color: white;
+    color: palevioletred;
+ }
